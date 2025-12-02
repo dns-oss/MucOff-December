@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muc-Off UK Retail Market Analysis Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset and Base Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark Gray Background */
+            color: #d1d5db; /* Light Gray Text */
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        /* Report Card Styling */
+        .report-card {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #1f2937; /* Slightly Lighter Gray Card Background */
+            border-radius: 12px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+            padding: 30px;
+        }
+
+        /* Header Styling */
+        .header {
+            background-color: #2b3340; /* Slightly lighter header background for contrast */
+            border-radius: 8px 8px 0 0;
+            overflow: hidden;
+            margin: -30px -30px 30px -30px;
+        }
+
+        .header-title {
+            background-color: #2563eb; /* Medium Blue Accent */
+            color: white;
+            padding: 20px 30px;
+            font-size: 2em;
+            font-weight: 700;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #374151; /* Subtle separator */
+            padding-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #f3f4f6; /* White-ish title text */
+            margin-bottom: 15px;
+        }
+
+        /* List Styling */
+        ul {
+            list-style: disc;
+            margin: 10px 0 10px 20px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Color Highlighting */
+        .text-green {
+            color: #4ade80; /* Text Green 400 */
+        }
+
+        .text-red {
+            color: #f87171; /* Text Red 400 */
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #374151;
+        }
+
+        th {
+            background-color: #374151; /* Dark Gray Table Header */
+            color: #f3f4f6;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #2a3447; /* Alternating Row Color */
+        }
+
+        /* Button Styling (Download & CTA) */
+        .button-container {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 30px;
+            position: relative; /* For absolute positioning of download button */
+        }
+        
+        #download-btn {
+            background-color: #10b981; /* Teal/Emerald Green */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-decoration: none;
+        }
+
+        #download-btn:hover {
+            background-color: #059669;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 30px 0 10px 0;
+            border-top: 1px solid #374151;
+            margin-top: 30px;
+        }
+
+        .cta-button {
+            background-color: #2563eb; /* Blue CTA button */
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #1e40af;
+        }
+        
+        /* Helper for download functionality */
+        .download-trigger {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="report-card">
+        <div class="header">
+            <div class="header-title">MUC-OFF UK RETAIL MARKET ANALYSIS REPORT</div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">EXECUTIVE SUMMARY</div>
+            <p>
+                The UK retail network demonstrates concerning pricing discipline issues across key product categories. While some partners maintain excellent Suggested Retail Price (SRP) compliance, significant pricing volatility threatens market stability and brand positioning. Immediate intervention is required.
+            </p>
+            <ul>
+                <li>Market Status: <span class="text-red">REQUIRES IMMEDIATE INTERVENTION</span></li>
+                <li>Pricing Discipline: <span class="text-red">POOR</span> (Only 34% average compliance across major retailers)</li>
+                <li>Competitive Intensity: <span class="text-red">HIGH</span> (Average 40+ competitors per product)</li>
+                <li>Brand Protection: <span class="text-red">AT RISK</span> due to pricing volatility and premium abuse</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">PORTFOLIO & PRICING OVERVIEW</div>
+            
+            <p>The UK product range spans 20 distinct categories with 437 unique products (excluding variants). Most products are positioned in the £20-30 premium segment.</p>
+            
+            <p>Key Pricing Concerns:</p>
+            <ul>
+                <li>Premium pricing abuse: 5 major retailers consistently price 20-47% above SRP.</li>
+                <li>Extreme price volatility: Some categories show 1,179% price ranges vs. SRP.</li>
+                <li>Low compliance rates: Only 2 retailers achieve >90% pricing compliance.</li>
+            </ul>
+
+            <div class="section-title" style="margin-top: 25px;">Extreme Price Volatility</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Price Range</th>
+                        <th>Variation vs. SRP</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tire Repair Supplies</td>
+                        <td>£2.49 - £237.72</td>
+                        <td><span class="text-red">1,179%</span></td>
+                    </tr>
+                    <tr>
+                        <td>Vehicle Cleaning</td>
+                        <td>£2.39 - £219.33</td>
+                        <td><span class="text-red">718%</span></td>
+                    </tr>
+                    <tr>
+                        <td>Vehicle Carpet Cleaners</td>
+                        <td>£4.49 - £133.00</td>
+                        <td><span class="text-red">626%</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px; font-size: 0.9em; color: #9ca3af;">This level of price dispersion indicates a complete loss of market control and suggests unauthorized distribution channels or predatory pricing behaviors.</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">RETAILER COMPLIANCE ANALYSIS</div>
+
+            <div class="section-title" style="font-size: 1.25em;">Compliant Partners (Maintaining Fair Competition)</div>
+            <ul>
+                <li>Bike Tart: Most disciplined partner with <span class="text-green">96% compliance rate</span> (+2.5% average deviation from SRP) across 198 products.</li>
+                <li>Tredz: Maintains reasonable discipline with <span class="text-green">56% compliance</span> (+8.5% average deviation) across the largest product range (240 products).</li>
+            </ul>
+
+            <div class="section-title" style="font-size: 1.25em; margin-top: 25px;">Problem Retailers (Market Disruptors)</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Retailer</th>
+                        <th>Critical Issue</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Holland Bike Shop</td>
+                        <td><span class="text-red">47% average premium</span> over SRP with only <span class="text-red">9% compliance</span>.</td>
+                    </tr>
+                    <tr>
+                        <td>Certini</td>
+                        <td>Carries the largest problematic range (220 products) at <span class="text-red">22% premium</span>.</td>
+                    </tr>
+                    <tr>
+                        <td>Bicycle Chain & Leeli Cycles</td>
+                        <td>Consistent <span class="text-red">30%+ overpricing</span> with <span class="text-red">&lt;6% compliance rates</span>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">MARKET COMPETITION INTENSITY</div>
+            <p>Your products face significant competitive pressure with high retailer density. Competitive pricing behavior shows high dispersion but a positive sign of no significant undercutting.</p>
+            
+            <ul>
+                <li>Average competitors per product:
+                    <ul>
+                        <li>Car Wash Brushes: 73 competitors per product</li>
+                        <li>Vehicle Cleaners: 56 competitors per product</li>
+                        <li>Tire Repair Supplies: 47 competitors per product</li>
+                    </ul>
+                </li>
+                <li>Average deviation from your SRP across all categories: 15.7%.</li>
+                <li>100% of categories show high price dispersion (&gt;20% of SRP range).</li>
+                <li>Positive competitive sign: Zero significant undercutting detected.</li>
+            </ul>
+        </div>
+
+        <div class="section" style="border-bottom: none; padding-bottom: 0;">
+            <div class="section-title">STRATEGIC RECOMMENDATIONS</div>
+            
+            <div class="section-title" style="font-size: 1.25em;">Immediate Actions Required:</div>
+            <ol>
+                <li>Retailer Intervention:
+                    <ul>
+                        <li>Formal pricing policy review with Holland Bike Shop, Certini, Bicycle Chain.</li>
+                        <li>Consider distribution restrictions for persistent violators.</li>
+                        <li>Implement automated pricing compliance monitoring.</li>
+                    </ul>
+                </li>
+                <li>Channel Control:
+                    <ul>
+                        <li>Investigate extreme pricing outliers (£237+ tire repair kits suggest gray market).</li>
+                        <li>Tighten distribution agreements with volume-based pricing tiers.</li>
+                        <li>Consider selective distribution for premium categories.</li>
+                    </ul>
+                </li>
+                <li>Partnership Strengthening:
+                    <ul>
+                        <li>Reward compliant partners (Bike Tart, Tredz) with exclusive product access.</li>
+                        <li>Develop preferred retailer program with SRP compliance incentives.</li>
+                        <li>Provide pricing guidance and market positioning support.</li>
+                    </ul>
+                </li>
+            </ol>
+            
+            <div class="section-title" style="font-size: 1.25em; margin-top: 25px;">Long-term Market Stability:</div>
+            <ul>
+                <li>MAP Policy Implementation: Establish Minimum Advertised Prices for core categories.</li>
+                <li>Channel Segmentation: Implement different pricing strategies for premium vs. mass market retailers.</li>
+                <li>Competitive Monitoring: Implement weekly price tracking alerts for volatility management.</li>
+            </ul>
+        </div>
+
+        <div class="cta-section">
+            <div class="section-title" style="color: #f3f4f6; margin-bottom: 20px;">Ready to Address Market Volatility?</div>
+            <a href="https://meetings-eu1.hubspot.com/daniel-self" target="_blank" class="cta-button">Book a Strategy Meeting</a>
+        </div>
+
+        <div class="button-container download-trigger">
+            <button id="download-btn" onclick="downloadReport()">Download Report</button>
+        </div>
+
+    </div>
+
+    <script>
+        function downloadReport() {
+            // Get the entire HTML content
+            const htmlContent = document.documentElement.outerHTML;
+            
+            // Create a Blob from the content
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            
+            // Create a link element
+            const a = document.createElement('a');
+            
+            // Set the file name
+            a.download = 'Competitive_Analysis_Report.html';
+            
+            // Set the Blob as the link's href
+            a.href = URL.createObjectURL(blob);
+            
+            // Append the link to the body (necessary for Firefox)
+            document.body.appendChild(a);
+            
+            // Programmatically click the link to trigger the download
+            a.click();
+            
+            // Clean up by removing the link and revoking the object URL
+            document.body.removeChild(a);
+            URL.revokeObjectURL(a.href);
+        }
+    </script>
+
+</body>
+</html>
